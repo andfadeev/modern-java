@@ -1,0 +1,10 @@
+Alice,30
+Bob,17
+Charlie,22
+Diana,15
+Eve,45
+Frank,18
+Grace,16
+Hank,27
+Ivy,19
+Jack,12
